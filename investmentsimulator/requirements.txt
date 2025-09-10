@@ -1,0 +1,4 @@
+Required pip-installable libraries:
+- tabulate
+- matplotlib
+- numpy
